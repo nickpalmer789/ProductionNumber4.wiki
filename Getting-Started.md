@@ -1,7 +1,7 @@
 ## Introduction:
 This project uses the LAMP (Linux, Apache, MySQL, and PHP) stack. As such it is important to set up your local development environment properly so that you can develop new code without having to publish it publicly. 
 
-## Install/Configure Apache and PHP
+### Install/Configure Apache and PHP
 1. Install apache2 and PHP:  
 `$ sudo apt-get install php libapache2-mod-php php-mcrypt`
 
